@@ -1,0 +1,53 @@
+   <html>
+    <head>
+        <tittle>
+            Animation
+        </tittle>
+        <style>
+            body
+            {
+                animation-name: example;animation-duration: 4s;
+                animation-iteration-count: infinite;
+            }
+            @keyframes example {
+                0% {
+                    background-color: rgb(147, 248, 248);
+                }
+                10% {
+                    background-color: rgb(155, 240, 243);
+                }
+                20% {
+                    background-color: rgb(111, 235, 235);
+                }
+            30% {
+                background-color: rgb(83, 207, 238);
+            }
+            40% {
+                background-color: rgb(72, 212, 247);
+            }
+            50% {
+                background-color: rgb(49, 204, 243);
+            } 60% {
+                background-color: rgb(18, 187, 230);
+            }
+             70% {
+                background-color: rgb(13, 162, 199);
+            }
+            80% {
+                background-color: rgb(7, 132, 163);
+            }
+             90% {
+                background-color: rgb(3, 103, 128);
+            }
+            100% {
+                background-color: rgb(1, 61, 77);
+            }
+            }
+            
+            }
+            </style>
+    </head>
+    <body>
+        hello world
+    </body>
+</html>
